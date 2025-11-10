@@ -7,3 +7,5 @@
 
 build/
 pubspec.lock
+config.bat
+node_modules
